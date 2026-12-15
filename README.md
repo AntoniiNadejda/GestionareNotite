@@ -1,5 +1,3 @@
-
-
 \# Aplicatie de gestiune a notitelor
 
 
@@ -37,4 +35,12 @@ Antonii Nadejda
 Grupa W-2341
 
 
+
+\## Functionalitati
+
+\- Crearea notitelor
+
+\- Vizualizarea notitelor
+
+\- Organizarea notitelor
 
