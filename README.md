@@ -36,11 +36,10 @@ Grupa W-2341
 
 
 
-\## Functionalitati
-
-\- Crearea notitelor
-
-\- Vizualizarea notitelor
-
-\- Organizarea notitelor
-
+## Functionalitati
+- Crearea notitelor
+- Vizualizarea notitelor
+- Adaugarea notitelor
+- Editarea notitelor
+- Stergerea notitelor
+- Organizarea notitelor
