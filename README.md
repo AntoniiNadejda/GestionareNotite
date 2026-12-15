@@ -1,5 +1,3 @@
-
-
 \# Aplicatie de gestiune a notitelor
 
 
@@ -35,6 +33,22 @@ Utilizatorii pot crea, vizualiza, modifica si sterge notite.
 Antonii Nadejda
 
 Grupa W-2341
+
+
+
+\## Functionalitati note
+
+
+
+\- Adaugarea notitelor.
+
+\- Vizualizarea notitelor.
+
+\- Editarea notitelor.
+
+\- Stergerea notitelor.
+
+\- Salvarea notitelor.
 
 
 
